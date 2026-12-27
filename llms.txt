@@ -1,0 +1,26 @@
+# John Linnu Kalavala — Web Systems & Application Developer
+
+> Electrical & Electronics Engineering (B.Tech EEE, 2024–2028) undergraduate at JNTU College of Engineering Kakinada (JNTUK), building production web applications, Progressive Web Apps (PWAs), automated PDF/DOCX quotation engines, and UPI/QR ticketing platforms.
+
+## Identity & Quick Facts
+- **Name:** John Linnu Kalavala
+- **Education:** B.Tech in Electrical & Electronics Engineering (EEE), JNTU College of Engineering Kakinada (JNTUK), 2024–2028
+- **Role:** Full-Stack Web Systems & Application Developer
+- **Primary Portfolio:** https://johnlinnu.netlify.app/
+- **GitHub:** https://github.com/kalavalajohnlinnu-ui
+- **Resume (Web):** https://johnlinnu.netlify.app/resume.html
+- **Resume (PDF):** https://johnlinnu.netlify.app/assets/resume.pdf
+
+## Flagship Live Projects
+- [TIMA Music Studio Management & Slot Booking PWA](https://johnlinnu.netlify.app/tima-demo.html): End-to-end studio scheduling Progressive Web App for Thomas International Music Academy across 18 daily hours (5 AM–11 PM) and 9 instrument studios, with dual coach/student portals and Web Audio API attendance chimes.
+- [TechSummit 2026 Registration & PhonePe UPI Ticketing](https://johnlinnu.netlify.app/techsummit-demo.html): Multi-tier conference pass registration with 18% GST billing, an in-app PhonePe UPI payment gateway modal with animated QR scanning, and instant digital QR entry badge generation.
+- [KAPL Enterprises Solar Quotation Generator](https://johnlinnu.netlify.app/demo.html): Client-side solar quotation engine with automatic GST, government subsidy computation, and branded A4 PDF generation.
+- **Solar Document Generator Pro (KAPL Enterprises):** Single-form batch automation generating 6 official DOCX legal & engineering agreements via Docxtemplater and PizZip.
+- **Bharat Pro Lifts Technical Quotation Engine:** Elevator load-matrix calculation and automated proposal generator.
+- **Effisol Energy Solutions Commercial Platform:** Tier-1 solar module catalog and instant commercial quotation web system.
+
+## Core Technical Stack
+- **Frontend:** HTML5, CSS3, Modern JavaScript (ES6+), 3D CSS Transforms, Responsive UI
+- **Backend & Data:** Node.js, REST APIs, SQLite, Progressive Web Apps (PWA), Web Push, Web Audio API
+- **Document & Fintech Automation:** jsPDF, html2canvas, Docxtemplater, PizZip, QR Code Generation, UPI Payment Flows
+- **Engineering Foundation (EEE):** Circuit Theory & Networks, Digital Electronics, Microprocessors & Embedded Systems
